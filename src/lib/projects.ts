@@ -587,48 +587,73 @@ const projectsSource: Project[] = [
       en: "I developed the visual identity in its entirety, from research and concept development to the logotype, typography, color palette and graphic elements.",
       pt: "Realizei o projeto de identidade visual integralmente, da pesquisa e defesa conceitual ao logotipo, tipografia, paleta e grafismos.",
     },
-    // Same pictures as before the Figma renumbering (476:448): the thumbnail
-    // is still the red illustration (was 1, now 6).
-    tileImage: asset("budapest-forro", "bff-06"),
+    // Thumbnail stays the red main illustration.
+    tileImage: asset("budapest-forro", "bff-05"),
     gallery: [
-      asset("budapest-forro", "bff-01"),
-      asset("budapest-forro", "bff-02"),
-      asset("budapest-forro", "bff-06"),
-      asset("budapest-forro", "bff-09"),
+      asset("budapest-forro", "bff-01-still"),
+      asset("budapest-forro", "bff-03"),
+      asset("budapest-forro", "bff-05"),
+      asset("budapest-forro", "bff-08"),
       asset("budapest-forro", "bff-10"),
-      asset("budapest-forro", "bff-11"),
       asset("budapest-forro", "bff-12"),
-      asset("budapest-forro", "bff-13"),
+      asset("budapest-forro", "bff-14"),
+      asset("budapest-forro", "bff-09a"),
     ],
-    // Case-study layout — real webp exports, each keeping its native aspect:
-    // wide landscapes (1800×1105 / 1800×1013), tall portraits (1342×1682),
-    // and a 3-col strip of narrow portraits (877×1217).
-    // Files are numbered in the order of Julia's Figma layout (node 476:448).
+    // Case-study layout, numbered in the order of Julia's Figma export frame
+    // (PROJETOS-SITE › Budapest, node 380:2). Ratios match the Figma boxes:
+    // full-width 1920×1080, 3-col colour variations 624×867, pairs 948×1080.
+    // Animations are H.264 MP4 (no audio).
     sections: [
-      { kind: "hero", src: asset("budapest-forro", "bff-01"), ratio: "1800/1105" },
-      { kind: "hero", src: asset("budapest-forro", "bff-02"), ratio: "1800/1105" },
+      { kind: "hero", src: asset("budapest-forro", "bff-01", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-02", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-03"), ratio: "1920/1080" },
       {
         kind: "cols",
         cols: 3,
         images: [
-          asset("budapest-forro", "bff-03"),
-          asset("budapest-forro", "bff-04"),
-          asset("budapest-forro", "bff-05"),
+          asset("budapest-forro", "bff-04a"),
+          asset("budapest-forro", "bff-04b"),
+          asset("budapest-forro", "bff-04c"),
         ],
-        ratio: "877/1217",
+        ratio: "624/867",
       },
-      { kind: "hero", src: asset("budapest-forro", "bff-06"), ratio: "1800/1105" },
+      { kind: "hero", src: asset("budapest-forro", "bff-05"), ratio: "1920/1080" },
       {
         kind: "cols",
         cols: 2,
-        images: [asset("budapest-forro", "bff-07", "gif"), asset("budapest-forro", "bff-08")],
-        ratio: "1342/1682",
+        images: [asset("budapest-forro", "bff-06a", "mp4"), asset("budapest-forro", "bff-06b")],
+        ratio: "948/1080",
       },
-      { kind: "hero", src: asset("budapest-forro", "bff-09"), ratio: "1800/1105" },
-      { kind: "hero", src: asset("budapest-forro", "bff-10"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-11"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-12"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-13"), ratio: "1800/1013" },
+      { kind: "hero", src: asset("budapest-forro", "bff-07", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-08"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-09a"), asset("budapest-forro", "bff-09b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-10"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-11a"), asset("budapest-forro", "bff-11b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-12"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-13a", "mp4"), asset("budapest-forro", "bff-13b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-14"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-15a"), asset("budapest-forro", "bff-15b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-16", "mp4"), ratio: "1920/1080" },
     ],
     bg: "#c81f3f",
     // Auto-invert of this saturated red lands on low-contrast teal; use a
