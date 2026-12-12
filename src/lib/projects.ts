@@ -654,6 +654,12 @@ const projectsSource: Project[] = [
         ratio: "948/1080",
       },
       { kind: "hero", src: asset("budapest-forro", "bff-16", "mp4"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-17a"), asset("budapest-forro", "bff-17b", "mp4")],
+        ratio: "948/1080",
+      },
     ],
     bg: "#c81f3f",
     // Auto-invert of this saturated red lands on low-contrast teal; use a
