@@ -565,6 +565,10 @@ const projectsSource: Project[] = [
       items: [
         { role: ROLE.artLead, people: "Julia Paternostro" },
         { role: ROLE.conceptRationale, people: "Julia Paternostro" },
+        {
+          role: ROLE.eventPhotography,
+          people: "Alberto Rodriguez, János Szabó R., Veronika Breuer",
+        },
       ],
       client: "Budapest Forró Festival",
     },
@@ -580,8 +584,8 @@ const projectsSource: Project[] = [
     category: { en: "Branding", pt: "Branding" },
     year: "2026",
     brief: {
-      en: "Budapest Forró Festival is an international forró gathering held on Margaret Island, in the middle of the Danube, bringing together three days of concerts, dancing and workshops.\nCreated for the festival’s first edition, the visual identity connects the Brazilian roots of forró with the landscape of Budapest. The Danube, one of the city’s most defining features, runs through the system alongside the vegetation of Margaret Island and graphic elements inspired by the world of forró, creating a visual language that belongs both to the music and to the place where the festival takes place.\nIn the logotype, two gender-neutral figures dance intertwined, while a custom typeface brings rhythm and movement to the composition. A warm, vibrant palette contrasts with the island’s green tones, and organic shapes extend throughout the identity.",
-      pt: "Budapest Forró Festival é um encontro internacional de forró realizado na Ilha Margarida, no meio do rio Danúbio, reunindo três dias de shows, dança e workshops. Criada para a primeira edição do festival, a identidade visual conecta as raízes brasileiras do forró à paisagem de Budapeste. O Danúbio, um dos elementos mais marcantes da cidade, atravessa o sistema junto à vegetação da Ilha Margarida e a elementos gráficos inspirados no universo do forró, criando uma linguagem visual que pertence tanto à música quanto ao lugar onde o festival acontece. No logotipo, duas figuras sem gênero definido dançam entrelaçadas, enquanto uma tipografia customizada traz ritmo e movimento à composição. Uma paleta quente e vibrante contrasta com os tons de verde da ilha, e formas orgânicas se desdobram por toda a identidade.",
+      en: "An international gathering of music, dance and workshops on Margaret Island, in the heart of Budapest. Born from a community that has been growing since 2018, the festival celebrates diversity, freedom of expression and cultural exchange through dance.\nCreated for the first edition, the identity brings the Brazilian roots of forró closer to the landscape of Budapest, steering clear of cultural stereotypes. In the logo, two figures dance intertwined, deconstructing the traditional gender roles of the dance. Inspired by Matisse’s cut-outs, the graphic language combines organic shapes and bodies in motion with a warm, vibrant palette that contrasts with the green of the island.",
+      pt: "Encontro internacional de música, dança e workshops na Ilha Margarida, no coração de Budapeste. Nascido de uma comunidade que cresce desde 2018, o festival celebra a diversidade, a liberdade de expressão e o intercâmbio cultural por meio da dança.\nCriada para a primeira edição, a identidade aproxima as raízes brasileiras do forró da paisagem de Budapeste, fugindo dos estereótipos culturais. No logotipo, duas figuras dançam entrelaçadas, desconstruindo os papéis tradicionais de gênero na dança. Inspirada nos recortes de Matisse, a linguagem gráfica combina formas orgânicas e corpos em movimento com uma paleta quente e vibrante, que contrasta com o verde da ilha.",
     },
     context: {
       en: "I developed the visual identity in its entirety, from research and concept development to the logotype, typography, color palette and graphic elements.",
