@@ -565,6 +565,10 @@ const projectsSource: Project[] = [
       items: [
         { role: ROLE.artLead, people: "Julia Paternostro" },
         { role: ROLE.conceptRationale, people: "Julia Paternostro" },
+        {
+          role: ROLE.eventPhotography,
+          people: "Alberto Rodriguez, János Szabó R., Veronika Breuer",
+        },
       ],
       client: "Budapest Forró Festival",
     },
@@ -580,55 +584,86 @@ const projectsSource: Project[] = [
     category: { en: "Branding", pt: "Branding" },
     year: "2026",
     brief: {
-      en: "Budapest Forró Festival is an international forró gathering held on Margaret Island, in the middle of the Danube, bringing together three days of concerts, dancing and workshops.\nCreated for the festival’s first edition, the visual identity connects the Brazilian roots of forró with the landscape of Budapest. The Danube, one of the city’s most defining features, runs through the system alongside the vegetation of Margaret Island and graphic elements inspired by the world of forró, creating a visual language that belongs both to the music and to the place where the festival takes place.\nIn the logotype, two gender-neutral figures dance intertwined, while a custom typeface brings rhythm and movement to the composition. A warm, vibrant palette contrasts with the island’s green tones, and organic shapes extend throughout the identity.",
-      pt: "Budapest Forró Festival é um encontro internacional de forró realizado na Ilha Margarida, no meio do rio Danúbio, reunindo três dias de shows, dança e workshops. Criada para a primeira edição do festival, a identidade visual conecta as raízes brasileiras do forró à paisagem de Budapeste. O Danúbio, um dos elementos mais marcantes da cidade, atravessa o sistema junto à vegetação da Ilha Margarida e a elementos gráficos inspirados no universo do forró, criando uma linguagem visual que pertence tanto à música quanto ao lugar onde o festival acontece. No logotipo, duas figuras sem gênero definido dançam entrelaçadas, enquanto uma tipografia customizada traz ritmo e movimento à composição. Uma paleta quente e vibrante contrasta com os tons de verde da ilha, e formas orgânicas se desdobram por toda a identidade.",
+      en: "Budapest Forró Festival is an international gathering of live music, dance and workshops on Margaret Island, in the heart of Budapest. Born out of a community growing since 2018, the festival celebrates diversity, freedom of expression and cultural exchange through dance.\nCreated for its first edition, the visual identity connects the Brazilian roots of forró with Budapest's landscape, moving beyond cultural stereotypes. Challenging traditional gender roles in dance, the logo depicts two figures in an embrace, while the typography echoes the rhythm and fluidity of their movements.\nInspired by Matisse's cut-outs, the graphic language combines organic shapes, bodies in motion and natural elements with a warm, vibrant colour palette that contrasts with the island's green surroundings.",
+      pt: "O Budapest Forró Festival é um encontro internacional de música, dança e workshops na Ilha Margarida, no coração de Budapeste. Nascido de uma comunidade que cresce desde 2018, o festival celebra a diversidade, a liberdade de expressão e o intercâmbio cultural por meio da dança.\nCriada para sua primeira edição, a identidade visual aproxima as raízes brasileiras do forró da paisagem de Budapeste, fugindo dos estereótipos culturais. A desconstrução dos papéis tradicionais de gênero na dança norteou a criação do logotipo, em que duas figuras dançam entrelaçadas, enquanto a tipografia acompanha o ritmo e a fluidez de seus movimentos.\nInspirada nos recortes de Matisse, a linguagem gráfica combina formas orgânicas, corpos em movimento e elementos da natureza com uma paleta quente e vibrante, que contrasta com os tons de verde da ilha.",
     },
     context: {
       en: "I developed the visual identity in its entirety, from research and concept development to the logotype, typography, color palette and graphic elements.",
       pt: "Realizei o projeto de identidade visual integralmente, da pesquisa e defesa conceitual ao logotipo, tipografia, paleta e grafismos.",
     },
-    // Same pictures as before the Figma renumbering (476:448): the thumbnail
-    // is still the red illustration (was 1, now 6).
-    tileImage: asset("budapest-forro", "bff-06"),
+    // Thumbnail stays the red main illustration.
+    tileImage: asset("budapest-forro", "bff-05"),
     gallery: [
-      asset("budapest-forro", "bff-01"),
-      asset("budapest-forro", "bff-02"),
-      asset("budapest-forro", "bff-06"),
-      asset("budapest-forro", "bff-09"),
+      asset("budapest-forro", "bff-01-still"),
+      asset("budapest-forro", "bff-03"),
+      asset("budapest-forro", "bff-05"),
+      asset("budapest-forro", "bff-08"),
       asset("budapest-forro", "bff-10"),
-      asset("budapest-forro", "bff-11"),
       asset("budapest-forro", "bff-12"),
-      asset("budapest-forro", "bff-13"),
+      asset("budapest-forro", "bff-14"),
+      asset("budapest-forro", "bff-09a"),
     ],
-    // Case-study layout — real webp exports, each keeping its native aspect:
-    // wide landscapes (1800×1105 / 1800×1013), tall portraits (1342×1682),
-    // and a 3-col strip of narrow portraits (877×1217).
-    // Files are numbered in the order of Julia's Figma layout (node 476:448).
+    // Case-study layout, numbered in the order of Julia's Figma export frame
+    // (PROJETOS-SITE › Budapest, node 380:2). Ratios match the Figma boxes:
+    // full-width 1920×1080, 3-col colour variations 624×867, pairs 948×1080.
+    // Animations are H.264 MP4 (no audio).
     sections: [
-      { kind: "hero", src: asset("budapest-forro", "bff-01"), ratio: "1800/1105" },
-      { kind: "hero", src: asset("budapest-forro", "bff-02"), ratio: "1800/1105" },
+      { kind: "hero", src: asset("budapest-forro", "bff-01", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-02", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-03"), ratio: "1920/1080" },
       {
         kind: "cols",
         cols: 3,
         images: [
-          asset("budapest-forro", "bff-03"),
-          asset("budapest-forro", "bff-04"),
-          asset("budapest-forro", "bff-05"),
+          asset("budapest-forro", "bff-04a"),
+          asset("budapest-forro", "bff-04b"),
+          asset("budapest-forro", "bff-04c"),
         ],
-        ratio: "877/1217",
+        ratio: "624/867",
       },
-      { kind: "hero", src: asset("budapest-forro", "bff-06"), ratio: "1800/1105" },
+      { kind: "hero", src: asset("budapest-forro", "bff-05"), ratio: "1920/1080" },
       {
         kind: "cols",
         cols: 2,
-        images: [asset("budapest-forro", "bff-07", "gif"), asset("budapest-forro", "bff-08")],
-        ratio: "1342/1682",
+        images: [asset("budapest-forro", "bff-06a", "mp4"), asset("budapest-forro", "bff-06b")],
+        ratio: "948/1080",
       },
-      { kind: "hero", src: asset("budapest-forro", "bff-09"), ratio: "1800/1105" },
-      { kind: "hero", src: asset("budapest-forro", "bff-10"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-11"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-12"), ratio: "1800/1013" },
-      { kind: "hero", src: asset("budapest-forro", "bff-13"), ratio: "1800/1013" },
+      { kind: "hero", src: asset("budapest-forro", "bff-07", "mp4"), ratio: "1920/1080" },
+      { kind: "hero", src: asset("budapest-forro", "bff-08"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-09a"), asset("budapest-forro", "bff-09b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-10"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-11a"), asset("budapest-forro", "bff-11b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-12"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-13a", "mp4"), asset("budapest-forro", "bff-13b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-14"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-15a"), asset("budapest-forro", "bff-15b")],
+        ratio: "948/1080",
+      },
+      { kind: "hero", src: asset("budapest-forro", "bff-16", "mp4"), ratio: "1920/1080" },
+      {
+        kind: "cols",
+        cols: 2,
+        images: [asset("budapest-forro", "bff-17a"), asset("budapest-forro", "bff-17b", "mp4")],
+        ratio: "948/1080",
+      },
     ],
     bg: "#c81f3f",
     // Auto-invert of this saturated red lands on low-contrast teal; use a
